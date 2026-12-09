@@ -152,7 +152,7 @@ export const Header: React.FC = () => {
                 className="flex items-baseline gap-1 px-2 py-1 rounded hover:outline hover:outline-1 hover:outline-white/40 transition-all cursor-pointer whitespace-nowrap shrink-0"
               >
                 <span className="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-white">
-                  Vero<span className="text-amber-400">Mart</span>
+                  Prince<span className="text-amber-400">Mart</span>
                 </span>
               </button>
             </div>
