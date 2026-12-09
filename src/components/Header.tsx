@@ -210,7 +210,7 @@ export const Header: React.FC = () => {
                     setSearchQuery(e.target.value);
                     setShowSuggestions(true);
                   }}
-                  placeholder="Search VeroMart for electronics, fashion, watches, home..."
+                  placeholder="Search PrinceMart for electronics, fashion, watches, home..."
                   className="flex-1 px-3.5 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none min-w-0"
                 />
 
