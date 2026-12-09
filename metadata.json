@@ -1,0 +1,6 @@
+{
+  "name": "VeroMart",
+  "description": "VeroMart — Premium multi-category online shopping destination for electronics, fashion, home, beauty, and everyday essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
